@@ -1,12 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QUẢN LÝ SINH VIÊN</title>
+    <title>QUẢN LÝ SINH VIÊN (Chương I)</title>
     <link rel="stylesheet" href="../CSS/Style.css">
 </head>
+
 <body>
-    
+    <div class="container">
+        <h1>Quản Lý Sinh Viên</h1>
+
+        <form id="formSinhVien">
+            <input type="text" id="maSV" placeholder="Mã SV" required>
+            <input type="text" id="tenSV" placeholder="Tên SV" required>
+            <input type="number" id="diemToan" placeholder="Điểm Toán" min="0" max="10" step="0.1" required>
+            <input type="number" id="diemVan" placeholder="Điểm Văn" min="0" max="10" step="0.1" required>
+            <button type="submit" id="btnSubmit">Thêm/Cập nhật SV</button>
+        </form>
+
+        <hr>
+
+        <table id="tableDanhSach">
+            <thead>
+                <tr>
+                    <th>Mã SV</th>
+                    <th>Tên SV</th>
+                    <th>Điểm Toán</th>
+                    <th>Điểm Văn</th>
+                    <th>ĐTB</th>
+                    <th>Xếp Loại</th>
+                    <th>Hành Động</th>
+                </tr>
+            </thead>
+            <tbody id="tbodyDanhSach">
+            </tbody>
+        </table>
+    </div>
+
+    <script type="module" src="./main.js"></script>
 </body>
+
 </html>
